@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio de ebanistería de autor por Felipe Ríos y obras selectas de artistas santandereanos. Muebles de lujo a medida y arte tradicional de Santander, Colombia.">
+    <title>Felipe Ríos | Taller de Arte y Carpintería</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header id="main-header" class="site-header">
+        <div class="container header-container">
+            <a href="#" class="brand-link" id="brand-logo-link">
+                <img src="assets/logo.png" alt="Logotipo Felipe Ríos" class="nav-logo" id="main-nav-logo">
+                <div class="brand-text">
+                    <span class="brand-name">Felipe Ríos</span>
+                    <span class="brand-tagline">Taller de Arte y Carpintería</span>
+                </div>
+            </a>
+            <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Abrir menú de navegación">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <nav class="main-navigation" id="navigation-bar">
+                <ul>
+                    <li><a href="#hero" class="nav-link active">Inicio</a></li>
+                    <li><a href="#carpentry" class="nav-link">Carpintería</a></li>
+                    <li><a href="#art-gallery" class="nav-link">Arte de Santander</a></li>
+                    <li><a href="#about" class="nav-link">El Taller</a></li>
+                    <li><a href="#contact" class="nav-link btn-nav">Cotizar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container hero-container">
+            <span class="hero-subtitle">Ebanistería de Autor & Colección de Arte</span>
+            <h1 class="hero-title">Donde la materia cobra vida y la madera se hace arte.</h1>
+            <p class="hero-description">Creación de mobiliario exclusivo a medida por Felipe Ríos y exhibición de obras inspiradoras de artistas de la región de Santander.</p>
+            <div class="hero-actions">
+                <a href="#carpentry" class="btn btn-primary" id="btn-hero-explore">Ver Muebles</a>
+                <a href="#art-gallery" class="btn btn-secondary" id="btn-hero-art">Ver Colección de Arte</a>
+            </div>
+        </div>
+        <div class="scroll-indicator" id="scroll-prompt">
+            <span class="scroll-text">Deslizar para explorar</span>
+            <i class="fa-solid fa-chevron-down arrow-animated"></i>
+        </div>
+    </section>
+
+    <!-- Showcase Highlight (Intro message) -->
+    <section class="intro-banner" id="intro-philosophy">
+        <div class="container">
+            <div class="intro-content">
+                <i class="fa-solid fa-quote-left quote-icon"></i>
+                <blockquote>
+                    "Trabajar la madera no es solo darle forma; es escuchar su veta, respetar su origen y crear una pieza que cuente una historia en el espacio que habita."
+                </blockquote>
+                <cite>— Felipe Ríos</cite>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carpentry Section (Felipe Ríos) -->
+    <section id="carpentry" class="portfolio-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Colección Felipe Ríos</span>
+                <h2>Ebanistería de Autor</h2>
+                <p>Diseño y fabricación artesanal de mobiliario premium con maderas seleccionadas, ensambles de alta precisión y acabados naturales.</p>
+            </div>
+
+            <!-- Filter Controls -->
+            <div class="filter-controls" id="carpentry-filters">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="tables">Mesas</button>
+                <button class="filter-btn" data-filter="seating">Sillas y Poltronas</button>
+                <button class="filter-btn" data-filter="storage">Muebles de Guardado</button>
+            </div>
+
+            <!-- Grid -->
+            <div class="portfolio-grid" id="carpentry-grid">
+                <!-- Item 1: Dining Table -->
+                <div class="grid-item" data-category="tables" id="item-dining-table">
+                    <div class="item-card">
+                        <div class="item-img-container">
+                            <img src="assets/images/carpentry_table.png" alt="Mesa de comedor en roble macizo" class="gallery-img">
+                            <div class="item-overlay">
+                                <a href="assets/images/carpentry_table.png" class="lightbox-trigger" data-title="Mesa de Comedor en Roble Macizo" data-desc="Mesa de comedor minimalista hecha de madera de roble europeo. Acabado de aceite de linaza natural con uniones de espiga pasante visibles en las esquinas." data-link="#contact">
+                                    <i class="fa-solid fa-expand"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="item-info">
+                            <span class="item-category">Mesa / Ebanistería</span>
+                            <h3>Mesa de Comedor Roble</h3>
+                            <p class="item-details">Roble europeo macizo con acabado de cera natural.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2: Lounge Chair -->
+                <div class="grid-item" data-category="seating" id="item-lounge-chair">
+                    <div class="item-card">
+                        <div class="item-img-container">
+                            <img src="assets/images/carpentry_chair.png" alt="Poltrona minimalista en madera de nogal" class="gallery-img">
+                            <div class="item-overlay">
+                                <a href="assets/images/carpentry_chair.png" class="lightbox-trigger" data-title="Poltrona Minimalista en Nogal" data-desc="Estructura orgánica de madera de nogal curvada a vapor. Cojines tapizados en cuero natural color tabaco, detalles de encaje perfectos." data-link="#contact">
+                                    <i class="fa-solid fa-expand"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="item-info">
+                            <span class="item-category">Asiento / Diseño</span>
+                            <h3>Poltrona de Descanso Nogal</h3>
+                            <p class="item-details">Estructura de nogal americano y cuero natural.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3: Credenza -->
+                <div class="grid-item" data-category="storage" id="item-credenza">
+                    <div class="item-card">
+                        <div class="item-img-container">
+                            <img src="assets/images/carpentry_credenza.png" alt="Credenza mid-century en madera de cerezo" class="gallery-img">
+                            <div class="item-overlay">
+                                <a href="assets/images/carpentry_credenza.png" class="lightbox-trigger" data-title="Credenza Mid-Century Cerezo" data-desc="Aparador de estilo escandinavo fabricado en madera de cerezo. Puertas corredizas con patrón geométrico de listones de madera fresados a mano." data-link="#contact">
+                                    <i class="fa-solid fa-expand"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="item-info">
+                            <span class="item-category">Guardado / Ebanistería</span>
+                            <h3>Credenza Mid-Century Cerezo</h3>
+                            <p class="item-details">Madera de cerezo con puertas de listones geométricos.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Art Gallery Section (Santander Artists) -->
+    <section id="art-gallery" class="art-section">
+        <div class="container">
+            <div class="section-header white-text">
+                <span class="section-tag">Herencia de Santander</span>
+                <h2>Artistas Santandereanos</h2>
+                <p>Un espacio dedicado a promover las pinturas y esculturas de talentos de Santander, capturando la luz, las texturas y el alma de nuestra tierra colombiana.</p>
+            </div>
+
+            <!-- Art Grid -->
+            <div class="art-grid" id="santander-art-grid">
+                <!-- Art Piece 1: Chicamocha -->
+                <div class="art-card" id="art-card-chicamocha">
+                    <div class="art-img-box">
+                        <img src="assets/images/art_chicamocha.png" alt="Pintura al óleo del Cañón del Chicamocha" class="gallery-img">
+                        <div class="art-badge">Pintura</div>
+                        <div class="art-overlay-btn">
+                            <a href="assets/images/art_chicamocha.png" class="lightbox-trigger" data-title="Cañón del Chicamocha (Óleo)" data-desc="Pintura original al óleo sobre lienzo de gran formato. Expresión abstracta de los pliegues tectónicos del cañón con colores arcilla y amarillos solares, enmarcado en cedro." data-artist="Artista: Diego Flórez (Bucaramanga)" data-link="#contact">
+                                Ver Detalles <i class="fa-solid fa-arrow-right-long"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="art-info">
+                        <h3>Cañón del Chicamocha</h3>
+                        <span class="artist-name">Diego Flórez</span>
+                        <p class="art-tech">Óleo sobre lienzo - Enmarcado en Cedro</p>
+                    </div>
+                </div>
+
+                <!-- Art Piece 2: Barichara -->
+                <div class="art-card" id="art-card-barichara">
+                    <div class="art-img-box">
+                        <img src="assets/images/art_barichara.png" alt="Acuarela de calle de Barichara" class="gallery-img">
+                        <div class="art-badge">Acuarela</div>
+                        <div class="art-overlay-btn">
+                            <a href="assets/images/art_barichara.png" class="lightbox-trigger" data-title="Tardes de Piedra y Buganvilias (Acuarela)" data-desc="Acuarela fina que plasma la luz del atardecer reflejada sobre las fachadas blancas y las calles empedradas de Barichara. Tonos cálidos y trazo impresionista." data-artist="Artista: Clara Inés Ortiz (San Gil)" data-link="#contact">
+                                Ver Detalles <i class="fa-solid fa-arrow-right-long"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="art-info">
+                        <h3>Tardes de Piedra y Buganvilias</h3>
+                        <span class="artist-name">Clara Inés Ortiz</span>
+                        <p class="art-tech">Acuarela sobre papel de algodón</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section (Felipe Ríos & Philosophy) -->
+    <section id="about" class="about-section">
+        <div class="container about-container">
+            <div class="about-image-side" id="about-image-showcase">
+                <div class="main-about-img-wrapper">
+                    <!-- Geometric stamp image representing the logo choice inside details -->
+                    <img src="assets/logo.png" alt="Sello de Calor Felipe Ríos" class="about-stamp-graphic" id="about-stamp-element">
+                </div>
+                <div class="experience-card">
+                    <span class="exp-number">15+</span>
+                    <span class="exp-text">Años de Oficio y Pasión</span>
+                </div>
+            </div>
+            <div class="about-text-side">
+                <span class="section-tag">El Creador</span>
+                <h2>Felipe Ríos</h2>
+                <h3>Ebanista, Diseñador y Promotor del Arte</h3>
+                <p>En el corazón de nuestro taller ubicado en Santander, nos dedicamos a fusionar dos pasiones: la rigurosa precisión de la ebanistería fina y la expresión libre de las artes plásticas. Cada mueble que sale de nuestras manos es diseñado con cuidado arquitectónico, seleccionando troncos de origen legal y tratándolos con técnicas tradicionales de ensamble que garantizan su durabilidad por generaciones.</p>
+                <p>Además, creemos firmemente en la fuerza creativa de nuestra región. Por ello, el taller se convierte también en una galería de exhibición itinerante, apoyando a pintores y escultores santandereanos cuya obra complementa el carácter y la sofisticación de los espacios de madera.</p>
+                
+                <div class="features-list">
+                    <div class="feature-item">
+                        <i class="fa-solid fa-tree feature-icon"></i>
+                        <div>
+                            <h4>Maderas de Origen Sostenible</h4>
+                            <p>Trabajamos únicamente con maderas secadas al horno y provenientes de fuentes certificadas.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa-solid fa-compass-drafting feature-icon"></i>
+                        <div>
+                            <h4>Diseño a Medida e Integrado</h4>
+                            <p>Desarrollamos proyectos a la medida del cliente, adaptando muebles para exhibición de obras de arte.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Commission Form -->
+    <section id="contact" class="contact-section">
+        <div class="container contact-container">
+            <div class="contact-info-panel">
+                <span class="section-tag white-tag">Contacto</span>
+                <h2>Hablemos de su próximo proyecto</h2>
+                <p>Ya sea que desee cotizar una mesa a medida, adquirir una de las obras de arte santandereanas en exhibición o encargar un mueble exclusivo de Felipe Ríos, envíenos sus ideas. Estaremos encantados de colaborar con usted.</p>
+                
+                <div class="contact-details">
+                    <div class="detail-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <h4>Ubicación del Taller</h4>
+                            <p>Barichara / Bucaramanga, Santander, Colombia</p>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>
+                            <h4>Correo Electrónico</h4>
+                            <p>contacto@feliperioscarpinteria.com</p>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <div>
+                            <h4>Teléfono / WhatsApp</h4>
+                            <p>+57 (300) 123-4567</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram de Felipe Rios"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook de Felipe Rios"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="Pinterest de Felipe Rios"><i class="fa-brands fa-pinterest"></i></a>
+                </div>
+            </div>
+
+            <div class="contact-form-panel" id="form-panel">
+                <h3>Formulario de Encargo</h3>
+                <form id="project-contact-form">
+                    <div class="form-group">
+                        <label for="form-name">Nombre Completo</label>
+                        <input type="text" id="form-name" name="name" required placeholder="Escriba su nombre">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="form-email">Correo Electrónico</label>
+                            <input type="email" id="form-email" name="email" required placeholder="ejemplo@correo.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="form-phone">Teléfono de Contacto</label>
+                            <input type="tel" id="form-phone" name="phone" placeholder="+57 300 000 0000">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="form-interest">¿En qué está interesado?</label>
+                        <select id="form-interest" name="interest">
+                            <option value="furniture-custom">Mueble de Carpintería Personalizado (Felipe Ríos)</option>
+                            <option value="art-purchase">Adquirir Obra de Arte de Santander</option>
+                            <option value="taller-visit">Visitar el Taller / Galería</option>
+                            <option value="other">Otro asunto</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="form-message">Detalles del Encargo / Mensaje</label>
+                        <textarea id="form-message" name="message" rows="5" required placeholder="Describa el mueble, dimensiones deseadas o la obra que capturó su atención..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">Enviar Mensaje</button>
+                </form>
+
+                <!-- Glassmorphic Success Message Overlay (Hidden by default) -->
+                <div class="form-success-overlay" id="success-overlay">
+                    <div class="success-message-card">
+                        <div class="success-icon-box">
+                            <i class="fa-solid fa-check"></i>
+                        </div>
+                        <h3>¡Mensaje Recibido!</h3>
+                        <p>Muchas gracias por contactarnos. Felipe Ríos o uno de nuestros artistas asociados se comunicará con usted en breve para afinar los detalles de su proyecto.</p>
+                        <button class="btn btn-secondary btn-sm" id="close-success-btn">Cerrar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <img src="assets/logo.png" alt="Felipe Ríos Logotipo Circular" class="footer-logo" id="footer-stamp-logo">
+                <div>
+                    <span class="footer-brand-name">Felipe Ríos</span>
+                    <span class="footer-brand-tagline">Taller de Arte y Carpintería</span>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Felipe Ríos. Todos los derechos reservados. Diseñado con amor en Santander, Colombia.</p>
+                <div class="footer-policy-links">
+                    <a href="#">Política de Privacidad</a>
+                    <a href="#">Términos de Servicio</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Lightbox Modal -->
+    <div class="lightbox-modal" id="custom-lightbox">
+        <button class="lightbox-close" id="lightbox-close-btn" aria-label="Cerrar visualizador">&times;</button>
+        <div class="lightbox-content">
+            <div class="lightbox-img-wrapper">
+                <img src="" alt="" id="lightbox-active-img">
+            </div>
+            <div class="lightbox-details-panel">
+                <span class="lightbox-artist" id="lightbox-artist-text"></span>
+                <h3 class="lightbox-title" id="lightbox-title-text">Título de la Obra</h3>
+                <p class="lightbox-description" id="lightbox-desc-text">Descripción detallada de la pieza, materiales utilizados y las dimensiones correspondientes.</p>
+                <a href="#contact" class="btn btn-primary btn-sm btn-lightbox-cta" id="lightbox-inquiry-btn">Cotizar esta pieza</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- JS Scripts -->
+    <script src="app.js"></script>
+</body>
+</html>
