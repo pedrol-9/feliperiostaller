@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Galería Premium de Carlos Augusto Ríos Duarte. Obras de arte, paisajes guanentinos y colecciones exclusivas.">
+    <title>Carlos Augusto Ríos Duarte | Galería Premium</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Estilos específicos para la galería premium */
+        .premium-gallery-header {
+            background-color: #0d1117;
+            color: #f0f0f0;
+            padding: 120px 0 60px;
+            text-align: center;
+            border-bottom: 1px solid #2d3748;
+        }
+        .premium-gallery-header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            color: #e2e8f0;
+        }
+        .premium-gallery-header p {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.2rem;
+            line-height: 1.8;
+            color: #cbd5e1;
+            font-style: italic;
+        }
+        
+        .artist-bio-section {
+            padding: 80px 0;
+            background-color: #f8fafc;
+        }
+        
+        .artist-bio-content {
+            display: flex;
+            gap: 50px;
+            align-items: center;
+        }
+        
+        .artist-bio-text {
+            flex: 1;
+        }
+        
+        .artist-bio-text h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: #1e293b;
+        }
+        
+        .artist-bio-text p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+            line-height: 1.7;
+            color: #475569;
+        }
+        
+        .artist-quote {
+            flex: 1;
+            background: #1e293b;
+            color: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        
+        .artist-quote blockquote {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            line-height: 1.6;
+            margin: 0;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .artist-quote blockquote::before {
+            content: '"';
+            position: absolute;
+            top: -20px;
+            left: -15px;
+            font-size: 5rem;
+            color: rgba(255,255,255,0.1);
+            z-index: -1;
+            font-family: serif;
+        }
+        
+        .premium-works-section {
+            padding: 80px 0;
+        }
+        
+        .premium-works-section h2 {
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8rem;
+            margin-bottom: 50px;
+        }
+        
+        .premium-gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 40px;
+        }
+        
+        .premium-artwork-card {
+            border-radius: 4px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .premium-artwork-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        
+        .premium-img-container {
+            position: relative;
+            width: 100%;
+            height: 400px;
+            overflow: hidden;
+        }
+        
+        .premium-img-container a {
+            display: block;
+            width: 100%;
+            height: 100%;
+        }
+        
+        .premium-img-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .premium-artwork-card:hover .premium-img-container img {
+            transform: scale(1.05);
+        }
+        
+        .premium-artwork-info {
+            padding: 25px;
+            background: white;
+            text-align: center;
+        }
+        
+        .premium-artwork-info h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+        }
+        
+        .premium-artwork-info p {
+            color: #64748b;
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+        }
+        
+        .btn-inquire {
+            display: inline-block;
+            padding: 10px 25px;
+            border: 1px solid #1e293b;
+            color: #1e293b;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-inquire:hover {
+            background: #1e293b;
+            color: white;
+        }
+        
+        @media (max-width: 768px) {
+            .artist-bio-content {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header id="main-header" class="site-header">
+        <div class="container header-container">
+            <a href="index.html" class="brand-link" id="brand-logo-link">
+                <img src="assets/logo.png" alt="Logotipo Felipe Ríos" class="nav-logo" id="main-nav-logo">
+                <div class="brand-text">
+                    <span class="brand-name">Felipe Ríos</span>
+                    <span class="brand-tagline">Taller de Arte y Carpintería</span>
+                </div>
+            </a>
+            <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Abrir menú de navegación">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <nav class="main-navigation" id="navigation-bar">
+                <ul>
+                    <li><a href="index.html#hero" class="nav-link">Inicio</a></li>
+                    <li><a href="index.html#art-gallery" class="nav-link">Arte de Santander</a></li>
+                    <li><a href="#premium-gallery" class="nav-link active">Galería Premium</a></li>
+                    <li><a href="index.html#contact" class="nav-link btn-nav">Cotizar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="premium-gallery-header" id="premium-gallery">
+        <div class="container">
+            <h1>Carlos Augusto Ríos Duarte</h1>
+            <p>"Como amante del paisaje, busco capturar la armonía entre las luces y las sombras para convertir el momento en memoria."</p>
+        </div>
+    </div>
+
+    <section class="artist-bio-section">
+        <div class="container">
+            <div class="artist-bio-content">
+                <div class="artist-bio-text">
+                    <h2>Un Canto a la Naturaleza</h2>
+                    <p>Artista Sangileño dedicado a darle vida a los paisajes, licenciado en Artes Visuales por la Universidad Pedagógica Nacional de Colombia, ha convertido sus lienzos en un canto a la naturaleza.</p>
+                    <p>Su obra, impregnada de una sensibilidad única, no solo captura la belleza de los escenarios guanentinos, sino que va más allá: cada pincelada busca despertar emociones profundas y tejer memorias que perduren para las generaciones futuras.</p>
+                    <p>A través de su arte, los colores vibrantes y las texturas cuidadosamente trabajadas invitan al espectador a detenerse, sentir y reconectar con la esencia de la tierra. Su legado no es solo visual, sino un puente hacia el alma de los paisajes que promete resonar en el tiempo.</p>
+                </div>
+                <div class="artist-quote">
+                    <blockquote>
+                        "Mi trabajo es un acto de resistencia; documento la belleza de una naturaleza frágil, buscando preservar en imágenes aquello que la huella humana amenaza con borrar."
+                    </blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="premium-works-section">
+        <div class="container">
+            <h2>Obras Selectas</h2>
+            
+            <div class="premium-gallery-grid">
+                <!-- Obra 1 -->
+                <div class="premium-artwork-card">
+                    <div class="premium-img-container">
+                        <a href="assets/works/papa_felipe/OBRA%201%20-%20CARLOS%20AUGUSTO%20RIOS.jpeg" class="lightbox-trigger" data-title="Obra 1" data-desc="Pintura de Paisaje Guanentino" data-artist="Carlos Augusto Ríos Duarte">
+                            <img src="assets/works/papa_felipe/OBRA%201%20-%20CARLOS%20AUGUSTO%20RIOS.jpeg" alt="Obra de Carlos Augusto Ríos Duarte 1">
+                        </a>
+                    </div>
+                    <div class="premium-artwork-info">
+                        <h3>Obra 1</h3>
+                        <p>Pintura de Paisaje Guanentino</p>
+                        <a href="index.html#contact" class="btn-inquire">Consultar Disponibilidad</a>
+                    </div>
+                </div>
+
+                <!-- Obra 2 -->
+                <div class="premium-artwork-card">
+                    <div class="premium-img-container">
+                        <a href="assets/works/papa_felipe/OBRA%202%20-%20CARLOS%20AUGUSTO%20RIOS.jpeg" class="lightbox-trigger" data-title="Obra 2" data-desc="Pintura de Paisaje Guanentino" data-artist="Carlos Augusto Ríos Duarte">
+                            <img src="assets/works/papa_felipe/OBRA%202%20-%20CARLOS%20AUGUSTO%20RIOS.jpeg" alt="Obra de Carlos Augusto Ríos Duarte 2">
+                        </a>
+                    </div>
+                    <div class="premium-artwork-info">
+                        <h3>Obra 2</h3>
+                        <p>Pintura de Paisaje Guanentino</p>
+                        <a href="index.html#contact" class="btn-inquire">Consultar Disponibilidad</a>
+                    </div>
+                </div>
+
+                <!-- Obra 3 -->
+                <div class="premium-artwork-card">
+                    <div class="premium-img-container">
+                        <a href="assets/works/papa_felipe/OBRA%203%20-%20CARLOS%20AUGUSTO%20RIOS.jpeg" class="lightbox-trigger" data-title="Obra 3" data-desc="Pintura de Paisaje Guanentino" data-artist="Carlos Augusto Ríos Duarte">
+                            <img src="assets/works/papa_felipe/OBRA%203%20-%20CARLOS%20AUGUSTO%20RIOS.jpeg" alt="Obra de Carlos Augusto Ríos Duarte 3">
+                        </a>
+                    </div>
+                    <div class="premium-artwork-info">
+                        <h3>Obra 3</h3>
+                        <p>Pintura de Paisaje Guanentino</p>
+                        <a href="index.html#contact" class="btn-inquire">Consultar Disponibilidad</a>
+                    </div>
+                </div>
+
+                <!-- Obra 4 -->
+                <div class="premium-artwork-card">
+                    <div class="premium-img-container">
+                        <a href="assets/works/papa_felipe/OBRA%204%20-%20CARLOS%20AUGUSTOS%20RIOS.jpeg" class="lightbox-trigger" data-title="Obra 4" data-desc="Pintura de Paisaje Guanentino" data-artist="Carlos Augusto Ríos Duarte">
+                            <img src="assets/works/papa_felipe/OBRA%204%20-%20CARLOS%20AUGUSTOS%20RIOS.jpeg" alt="Obra de Carlos Augusto Ríos Duarte 4">
+                        </a>
+                    </div>
+                    <div class="premium-artwork-info">
+                        <h3>Obra 4</h3>
+                        <p>Pintura de Paisaje Guanentino</p>
+                        <a href="index.html#contact" class="btn-inquire">Consultar Disponibilidad</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <img src="assets/logo.png" alt="Felipe Ríos Logotipo Circular" class="footer-logo" id="footer-stamp-logo">
+                <div>
+                    <span class="footer-brand-name">Felipe Ríos</span>
+                    <span class="footer-brand-tagline">Taller de Arte y Carpintería</span>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Felipe Ríos. Todos los derechos reservados. Diseñado con amor en Santander, Colombia.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Lightbox Modal -->
+    <div class="lightbox-modal" id="custom-lightbox">
+        <button class="lightbox-close" id="lightbox-close-btn" aria-label="Cerrar visualizador">&times;</button>
+        <div class="lightbox-content">
+            <div class="lightbox-img-wrapper">
+                <img src="" alt="" id="lightbox-active-img">
+            </div>
+            <div class="lightbox-details-panel">
+                <span class="lightbox-artist" id="lightbox-artist-text"></span>
+                <h3 class="lightbox-title" id="lightbox-title-text">Título de la Obra</h3>
+                <p class="lightbox-description" id="lightbox-desc-text">Descripción detallada de la pieza, materiales utilizados y las dimensiones correspondientes.</p>
+                <a href="index.html#contact" class="btn btn-primary btn-sm btn-lightbox-cta" id="lightbox-inquiry-btn">Cotizar esta pieza</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- JS Scripts -->
+    <script src="app.js"></script>
+</body>
+</html>
